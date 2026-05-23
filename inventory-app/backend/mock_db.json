@@ -1,0 +1,229 @@
+{
+  "stores": {
+    "test-store": {
+      "id": "test-store",
+      "name": "Tindahan ni Juan",
+      "owner_phone": "+639123456789",
+      "address": "123 Rizal St, Tondo, Manila",
+      "created_at": "2026-05-23T01:35:42.995Z"
+    }
+  },
+  "users": {
+    "test-owner-uid": {
+      "store_id": "test-store",
+      "email": "owner@tindahan.com",
+      "role": "owner",
+      "name": "Juan dela Cruz",
+      "created_at": "2026-05-22T23:15:06.183Z"
+    },
+    "test-staff-uid": {
+      "store_id": "test-store",
+      "email": "staff@tindahan.com",
+      "role": "staff",
+      "name": "Maria Santos",
+      "created_at": "2026-05-22T23:15:06.184Z"
+    },
+    "juiol7jqpxj": {
+      "email": "owner@tindahan.com",
+      "role": "owner",
+      "store_id": "test-store",
+      "name": "Juan dela Cruz"
+    },
+    "12gikslkht2q": {
+      "email": "staff@tindahan.com",
+      "role": "staff",
+      "store_id": "test-store",
+      "name": "Maria Santos"
+    },
+    "gfhkci9w3z9": {
+      "email": "owner@tindahan.com",
+      "role": "owner",
+      "store_id": "test-store",
+      "name": "Juan dela Cruz"
+    },
+    "nqyqz6t92p": {
+      "email": "staff@tindahan.com",
+      "role": "staff",
+      "store_id": "test-store",
+      "name": "Maria Santos"
+    }
+  },
+  "products": {
+    "prod-coke": {
+      "id": "prod-coke",
+      "name": "jhudiel",
+      "price": 100000000,
+      "stock_qty": 12,
+      "low_stock_threshold": 5,
+      "store_id": "test-store",
+      "created_at": "2026-05-23T01:35:42.999Z",
+      "updated_at": "2026-05-23T01:40:37.171Z"
+    },
+    "prod-pancit": {
+      "id": "prod-pancit",
+      "name": "Lucky Me Pancit Canton",
+      "price": 15.5,
+      "stock_qty": 21,
+      "low_stock_threshold": 10,
+      "store_id": "test-store",
+      "created_at": "2026-05-23T01:35:43.000Z",
+      "updated_at": "2026-05-23T03:13:03.506Z"
+    },
+    "prod-milk": {
+      "id": "prod-milk",
+      "name": "bayag",
+      "price": 55,
+      "stock_qty": 8,
+      "low_stock_threshold": 5,
+      "store_id": "test-store",
+      "created_at": "2026-05-23T01:35:43.001Z",
+      "updated_at": "2026-05-23T01:39:41.299Z"
+    },
+    "prod-soysauce": {
+      "id": "prod-soysauce",
+      "name": "Silver Swan Soy Sauce 200ml",
+      "price": 18,
+      "stock_qty": 20,
+      "low_stock_threshold": 5,
+      "store_id": "test-store",
+      "created_at": "2026-05-23T01:35:43.002Z"
+    },
+    "prod-sardines": {
+      "id": "prod-sardines",
+      "name": "Sardines Ligo Red",
+      "price": 26,
+      "stock_qty": 15,
+      "low_stock_threshold": 6,
+      "store_id": "test-store",
+      "created_at": "2026-05-23T01:35:43.002Z"
+    },
+    "l46nhf4nsvj": {
+      "store_id": "test-store",
+      "name": "putang ina",
+      "price": 8.5,
+      "stock_qty": 0,
+      "low_stock_threshold": 4,
+      "created_at": "2026-05-22T23:31:20.136Z",
+      "updated_at": "2026-05-23T01:39:57.691Z"
+    }
+  },
+  "sales": {
+    "qnvt6094oh8": {
+      "store_id": "test-store",
+      "product_id": "prod-coke",
+      "product_name": "Coke 1.5L",
+      "qty_sold": 2,
+      "total_price": 150,
+      "sold_at": "2026-05-22T23:15:06.188Z"
+    },
+    "qigvigdxtm7": {
+      "store_id": "test-store",
+      "product_id": "prod-soysauce",
+      "product_name": "Silver Swan Soy Sauce 200ml",
+      "qty_sold": 1,
+      "total_price": 18,
+      "sold_at": "2026-05-22T23:15:06.189Z"
+    },
+    "8nkqzxdord": {
+      "store_id": "test-store",
+      "product_id": "l46nhf4nsvj",
+      "product_name": "SkyFlakes Crackers",
+      "qty_sold": 12,
+      "total_price": 102,
+      "sold_at": "2026-05-22T23:31:20.150Z"
+    },
+    "t6kwcaq08fa": {
+      "store_id": "test-store",
+      "product_id": "prod-pancit",
+      "product_name": "Lucky Me Pancit Canton",
+      "qty_sold": 1,
+      "total_price": 15.5,
+      "sold_at": "2026-05-23T00:04:13.118Z"
+    },
+    "bxhd5rtky5v": {
+      "store_id": "test-store",
+      "product_id": "prod-coke",
+      "product_name": "Coke 1.5L",
+      "qty_sold": 2,
+      "total_price": 150,
+      "sold_at": "2026-05-22T22:23:28.687Z",
+      "id": "bxhd5rtky5v"
+    },
+    "mxfvcw15bij": {
+      "store_id": "test-store",
+      "product_id": "prod-soysauce",
+      "product_name": "Silver Swan Soy Sauce 200ml",
+      "qty_sold": 1,
+      "total_price": 18,
+      "sold_at": "2026-05-22T00:23:28.687Z",
+      "id": "mxfvcw15bij"
+    },
+    "nid6949l6co": {
+      "store_id": "test-store",
+      "product_id": "prod-coke",
+      "product_name": "Coke 1.5L",
+      "qty_sold": 2,
+      "total_price": 150,
+      "sold_at": "2026-05-22T23:35:43.003Z",
+      "id": "nid6949l6co"
+    },
+    "idhj0vy6jer": {
+      "store_id": "test-store",
+      "product_id": "prod-soysauce",
+      "product_name": "Silver Swan Soy Sauce 200ml",
+      "qty_sold": 1,
+      "total_price": 18,
+      "sold_at": "2026-05-22T01:35:43.003Z",
+      "id": "idhj0vy6jer"
+    },
+    "ipd0x9s5kea": {
+      "store_id": "test-store",
+      "product_id": "prod-pancit",
+      "product_name": "Lucky Me Pancit Canton",
+      "qty_sold": 1,
+      "total_price": 15.5,
+      "sold_at": "2026-05-23T01:49:57.455Z",
+      "id": "ipd0x9s5kea"
+    },
+    "8uom7sbj8fm": {
+      "store_id": "test-store",
+      "product_id": "prod-pancit",
+      "product_name": "Lucky Me Pancit Canton",
+      "qty_sold": 3,
+      "total_price": 46.5,
+      "sold_at": "2026-05-23T02:03:11.178Z",
+      "channel": "foodpanda",
+      "id": "8uom7sbj8fm"
+    },
+    "ruypkg4r4bs": {
+      "store_id": "test-store",
+      "product_id": "prod-pancit",
+      "product_name": "Lucky Me Pancit Canton",
+      "qty_sold": 1,
+      "total_price": 15.5,
+      "sold_at": "2026-05-23T03:12:57.266Z",
+      "channel": "foodpanda",
+      "id": "ruypkg4r4bs"
+    },
+    "zjy9u24ek6": {
+      "store_id": "test-store",
+      "product_id": "prod-pancit",
+      "product_name": "Lucky Me Pancit Canton",
+      "qty_sold": 1,
+      "total_price": 15.5,
+      "sold_at": "2026-05-23T03:12:59.426Z",
+      "channel": "foodpanda",
+      "id": "zjy9u24ek6"
+    },
+    "alece12ae35": {
+      "store_id": "test-store",
+      "product_id": "prod-pancit",
+      "product_name": "Lucky Me Pancit Canton",
+      "qty_sold": 1,
+      "total_price": 15.5,
+      "sold_at": "2026-05-23T03:13:03.507Z",
+      "channel": "foodpanda",
+      "id": "alece12ae35"
+    }
+  }
+}
